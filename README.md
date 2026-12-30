@@ -1,4 +1,9 @@
 # Two-Dimensional Fin Heat-Transfer Study
+
+**HEAT TRANSFER · NUMERICAL MODELING**  
+[Research portfolio](https://github.com/AmirHajibeygi) · [All projects](https://github.com/AmirHajibeygi?tab=repositories)
+
+---
 This project focuses on the simulation and coding of a fin to analyze its temperature distribution in two dimensions. The two-dimensional approach simplifies the problem while still providing insightful results. A related [three-dimensional study](https://github.com/AmirHajibeygi/Fin-Heat-Transfer-3D) considers the same general setup.
 
 
