@@ -1,5 +1,5 @@
-# Heat-transfer-Fin-2-Dimensionall
-This project focuses on the simulation and coding of a fin to analyze its temperature distribution in two dimensions. The two-dimensional approach simplifies the problem while still providing insightful results. For a more advanced three-dimensional simulation, please refer to a separate project I have worked on.
+# Two-Dimensional Fin Heat-Transfer Study
+This project focuses on the simulation and coding of a fin to analyze its temperature distribution in two dimensions. The two-dimensional approach simplifies the problem while still providing insightful results. A related [three-dimensional study](https://github.com/AmirHajibeygi/Fin-Heat-Transfer-3D) considers the same general setup.
 
 
 **In this project, we intend to investigate heat transfer in two-dimensional space and cylindrical coordinates.**
@@ -34,3 +34,8 @@ For the next mesh, divide the angle of the complete circle into 10 parts and mes
   -  3.  **At the moment when the minimum temperature reached 48 degrees, also find the maximum temperature in the disk and plot the temperature changes of these nodes over time and analyze the results.**
    
   -  4.  **Draw a three-dimensional graph of the temperature of the central nodes over the time calculated in Part 2. The axes of the graph should include the temperature and location of each node and time.**
+
+
+## Files and reproducibility
+
+The four MATLAB scripts correspond to the different calculation parts. Open the relevant script in MATLAB and inspect its geometry, boundary conditions, material properties, and stopping criteria before running. The supplied images illustrate the problem and selected results. The calculations have not been independently rerun during this documentation update; perform mesh and convergence checks before drawing quantitative conclusions.
