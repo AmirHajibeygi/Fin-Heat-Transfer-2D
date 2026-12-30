@@ -4,8 +4,33 @@
 [Research portfolio](https://github.com/AmirHajibeygi) · [All projects](https://github.com/AmirHajibeygi?tab=repositories)
 
 ---
+
+<div align="center">
+
+<img src="images/Fin2.PNG" alt="Geometry illustration for the fin and disk study." width="680">
+
+<sub>Geometry illustration for the fin and disk study.</sub>
+
+</div>
+
+## Project at a glance
+
+| | |
+| --- | --- |
+| **Problem** | How does heat transfer through a copper fin and steel disk under different boundary conditions? |
+| **Method** | Use MATLAB to explore discretized two-dimensional temperature fields and transient behavior. |
+| **Result and scope** | The repository provides scripts and setup illustrations; numerical results require independent reruns and convergence checks. |
+
+**Contents:** [Study setup](#study-setup) · [Study tasks](#study-tasks) · [Files and reproducibility](#files-and-reproducibility)
+
+**Related projects:** [3D fin study](https://github.com/AmirHajibeygi/Fin-Heat-Transfer-3D) · [variable-area fin analysis](https://github.com/AmirHajibeygi/Variable-Area-Fin-Numerical-Analysis)
+
+---
+
 This project focuses on the simulation and coding of a fin to analyze its temperature distribution in two dimensions. The two-dimensional approach simplifies the problem while still providing insightful results. A related [three-dimensional study](https://github.com/AmirHajibeygi/Fin-Heat-Transfer-3D) considers the same general setup.
 
+
+## Study setup
 
 **In this project, we intend to investigate heat transfer in two-dimensional space and cylindrical coordinates.**
 **Consider a cylindrical copper fin with a base of 20 cm and a steel disk with a diameter of 40 cm. The overall objective of this project is to investigate the heat transfer from this fin to the disk below it. This assembly is located on the right half in the vicinity of air with a temperature of 40 degrees Celsius and a velocity of 1 meter per second, and on the left half in contact with water with a temperature of 30 degrees Celsius. Assume that the air and water have a large volume and therefore during the process Do not change temperature.**
@@ -23,6 +48,8 @@ This project focuses on the simulation and coding of a fin to analyze its temper
 
 ![Fin](images/Fin3.PNG)
 
+
+## Study tasks
 
 **Desires:**
   - 1. **First, assume that the fin base, the 20 cm cross-sectional surface, has a constant temperature of 35 degrees Celsius, and the bottom surface of the steel disk, i.e. the 40 cm cross-sectional surface, is insulated. On both sides, there are air and water according to the problem description. Under these conditions, calculate the temperature of the nodes in the base conditions and draw the temperature profile. Then, at a distance of 5 cm from the top surface of the disk, draw the exact bottom layer of the rubber fin according to the radius. To draw In the diagram, consider the meshes associated with angles 0 and 180.For the next mesh, consider a square mesh with a side length of 1 mm throughout the figure.
